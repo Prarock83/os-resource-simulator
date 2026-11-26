@@ -1,0 +1,4 @@
+algorithm,page_faults,page_hits,fault_rate_pct,hit_ratio_pct
+FIFO,15,5,75.0,25.0
+LRU,12,8,60.0,40.0
+OPTIMAL,9,11,45.0,55.0

@@ -1,0 +1,279 @@
+2026-11-26 16:48:22 | INFO | [BASH] Collected host OS telemetry - os=Linux, procs=17
+2026-11-26 16:48:22 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:48:22 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:48:22 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:48:22 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:48:22 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:48:22 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:48:22 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:48:22 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:48:22 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:48:22 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:48:22 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:48:22 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:48:22 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:48:22 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:48:22 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:48:24 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF
+2026-11-26 16:48:24 | INFO | [CPU] Simulated RR - processes=1, avg_wait=0.0, avg_tat=3.0
+2026-11-26 16:48:24 | INFO | [CPU] Simulated FCFS - processes=3, avg_wait=3.333, avg_tat=6.333
+2026-11-26 16:48:24 | INFO | [CPU] Simulated FCFS - processes=3, avg_wait=3.333, avg_tat=6.333
+2026-11-26 16:48:24 | INFO | [CPU] Simulated SJF - processes=3, avg_wait=2.667, avg_tat=5.667
+2026-11-26 16:48:24 | INFO | [CPU] Simulated SRTF - processes=3, avg_wait=1.667, avg_tat=4.667
+2026-11-26 16:48:24 | INFO | [CPU] Simulated PRIORITY - processes=3, avg_wait=3.333, avg_tat=6.333
+2026-11-26 16:48:24 | INFO | [CPU] Simulated RR - processes=3, avg_wait=3.333, avg_tat=6.333
+2026-11-26 16:48:24 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:48:24 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:48:24 | WARNING | [DEADLOCK] Banker's Safety Check -> UNSAFE - sequence=[]
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=2, total_seek=199, avg_seek=99.5
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:48:24 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=4, frames=1, faults=2, hit_ratio=50.0%
+2026-11-26 16:48:24 | INFO | [MEMORY] Partition allocation (BEST_FIT) - allocated=2/2, total_free=538
+2026-11-26 16:48:24 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=13, frames=3, faults=10, hit_ratio=23.08%
+2026-11-26 16:48:24 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=13, frames=3, faults=9, hit_ratio=30.77%
+2026-11-26 16:48:24 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=13, frames=3, faults=7, hit_ratio=46.15%
+2026-11-26 16:48:24 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:48:24 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:48:24 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:48:24 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:48:24 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:48:24 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:48:24 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:48:24 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:48:24 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:48:24 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:48:24 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:48:25 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF
+2026-11-26 16:48:39 | INFO | [GUI] Started Web GUI server - http://127.0.0.1:8791
+2026-11-26 16:48:50 | INFO | [GUI] Started Web GUI server - http://127.0.0.1:8792
+2026-11-26 16:49:01 | INFO | [GUI] Started Web GUI server - http://127.0.0.1:8793
+2026-11-26 16:49:18 | INFO | [GUI] Started Web GUI server - http://127.0.0.1:8793
+2026-11-26 16:49:50 | INFO | [BASH] Collected host OS telemetry - os=Linux, procs=52
+2026-11-26 16:49:50 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:49:50 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:49:50 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:49:50 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:49:50 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:49:50 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:49:50 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:49:50 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:49:50 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:49:50 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:49:50 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:49:50 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:49:50 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:49:50 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:49:50 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:49:51 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF
+2026-11-26 16:49:51 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:49:51 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:49:51 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:49:51 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:49:51 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:49:51 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:49:51 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:49:51 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:49:51 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:49:51 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:49:51 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:49:51 | INFO | [MEMORY] Partition allocation (FIRST_FIT) - allocated=3/4, total_free=959
+2026-11-26 16:49:51 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:49:51 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:49:51 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:49:51 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:49:51 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:49:51 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:49:51 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:50:00 | INFO | [BASH] Collected host OS telemetry - os=Linux, procs=61
+2026-11-26 16:50:00 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:50:00 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:50:00 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:50:00 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:50:00 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:50:00 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:50:00 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:50:00 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:50:00 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:50:00 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:50:00 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:50:00 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:50:00 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:50:00 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:50:00 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:50:01 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF
+2026-11-26 16:50:01 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:50:01 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:50:01 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:50:01 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:50:01 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:50:01 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:50:01 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:50:01 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:50:01 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:50:01 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:50:01 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:50:01 | INFO | [MEMORY] Partition allocation (FIRST_FIT) - allocated=3/4, total_free=959
+2026-11-26 16:50:01 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:50:01 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:50:01 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:50:01 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:50:01 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:50:01 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:50:01 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:50:18 | INFO | [BASH] Collected host OS telemetry - os=Linux, procs=70
+2026-11-26 16:50:18 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:50:18 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:50:18 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:50:18 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:50:18 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:50:18 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:50:18 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:50:18 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:50:18 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:50:18 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 16:50:18 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF
+2026-11-26 16:50:18 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:50:18 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 16:50:18 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 16:50:18 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 16:50:18 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 16:50:18 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 16:50:18 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 16:50:18 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:50:18 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 16:50:18 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 16:50:18 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 16:50:18 | INFO | [MEMORY] Partition allocation (FIRST_FIT) - allocated=3/4, total_free=959
+2026-11-26 16:50:18 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 16:50:18 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 22:21:45 | INFO | [GUI] Started Web GUI server - http://127.0.0.1:8765
+2026-11-26 22:21:46 | ERROR | [BASH] Invalid telemetry JSON - Expecting ',' delimiter: line 13 column 1 (char 342)
+2026-11-26 22:21:46 | ERROR | [API] GET /api/telemetry error - Telemetry script returned invalid JSON.
+2026-11-26 22:21:46 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:21:46 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 22:21:46 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 22:21:46 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 22:21:46 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 22:21:46 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:21:46 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:21:46 | INFO | [MEMORY] Partition allocation (FIRST_FIT) - allocated=3/4, total_free=959
+2026-11-26 22:21:46 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 22:21:46 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 22:21:46 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:21:46 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 22:21:46 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 22:21:46 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 22:21:46 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 22:21:46 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 22:21:46 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 22:21:46 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:21:46 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 22:21:46 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 22:21:46 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:21:46 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 22:21:46 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 22:21:46 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 22:21:46 | WARNING | [ANALYZER] matplotlib not installed; skipped PNG charts
+2026-11-26 22:21:46 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF
+2026-11-26 22:22:05 | ERROR | [BASH] Invalid telemetry JSON - Expecting ',' delimiter: line 13 column 1 (char 342)
+2026-11-26 22:22:05 | ERROR | [API] GET /api/telemetry error - Telemetry script returned invalid JSON.
+2026-11-26 22:22:09 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:22:09 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 22:22:09 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:22:09 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 22:22:09 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 22:22:09 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 22:22:09 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:22:09 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 22:22:09 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 22:22:09 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:22:09 | INFO | [MEMORY] Partition allocation (FIRST_FIT) - allocated=3/4, total_free=959
+2026-11-26 22:22:09 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 22:22:09 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 22:22:09 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:22:09 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 22:22:09 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 22:22:09 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:22:09 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 22:22:09 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 22:22:10 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:22:10 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 22:22:10 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 22:22:10 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 22:22:10 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:22:10 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 22:22:10 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 22:22:10 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:22:10 | INFO | [MEMORY] Partition allocation (FIRST_FIT) - allocated=3/4, total_free=959
+2026-11-26 22:22:10 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:22:10 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 22:22:10 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 22:22:10 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 22:22:10 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:22:10 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 22:22:10 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 22:22:10 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:22:10 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 22:22:10 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 22:22:31 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 22:22:31 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 22:22:31 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 22:22:31 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 22:22:31 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:22:31 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 22:22:31 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 22:22:31 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:22:31 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 22:22:31 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 22:22:31 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 22:22:31 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 22:22:31 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:22:31 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 22:22:31 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 22:22:31 | WARNING | [ANALYZER] matplotlib not installed; skipped PNG charts
+2026-11-26 22:22:31 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF
+2026-11-26 22:22:35 | INFO | [CPU] Simulated FCFS - processes=5, avg_wait=5.8, avg_tat=9.6
+2026-11-26 22:22:35 | INFO | [CPU] Simulated SJF - processes=5, avg_wait=4.8, avg_tat=8.6
+2026-11-26 22:22:35 | INFO | [CPU] Simulated SRTF - processes=5, avg_wait=3.8, avg_tat=7.6
+2026-11-26 22:22:35 | INFO | [CPU] Simulated PRIORITY - processes=5, avg_wait=6.4, avg_tat=10.2
+2026-11-26 22:22:35 | INFO | [CPU] Simulated RR - processes=5, avg_wait=8.8, avg_tat=12.6
+2026-11-26 22:22:35 | INFO | [CPU] Compared all CPU algorithms - best_wait=SRTF, best_tat=SRTF
+2026-11-26 22:22:35 | INFO | [MEMORY] Simulated FIFO Page Replacement - pages=20, frames=3, faults=15, hit_ratio=25.0%
+2026-11-26 22:22:35 | INFO | [MEMORY] Simulated LRU Page Replacement - pages=20, frames=3, faults=12, hit_ratio=40.0%
+2026-11-26 22:22:35 | INFO | [MEMORY] Simulated OPTIMAL Page Replacement - pages=20, frames=3, faults=9, hit_ratio=55.0%
+2026-11-26 22:22:35 | INFO | [DEADLOCK] Banker's Safety Check -> SAFE - sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-26 22:22:35 | INFO | [STORAGE] Simulated FCFS Disk Scheduling - requests=8, total_seek=640, avg_seek=80.0
+2026-11-26 22:22:35 | INFO | [STORAGE] Simulated SSTF Disk Scheduling - requests=8, total_seek=236, avg_seek=29.5
+2026-11-26 22:22:35 | INFO | [STORAGE] Simulated SCAN Disk Scheduling - requests=8, total_seek=331, avg_seek=41.38
+2026-11-26 22:22:35 | INFO | [STORAGE] Simulated C-SCAN Disk Scheduling - requests=8, total_seek=382, avg_seek=47.75
+2026-11-26 22:22:35 | INFO | [STORAGE] Simulated LOOK Disk Scheduling - requests=8, total_seek=299, avg_seek=37.38
+2026-11-26 22:22:35 | WARNING | [ANALYZER] matplotlib not installed; skipped PNG charts
+2026-11-26 22:22:35 | INFO | [ANALYZER] Completed full cross-module benchmark analysis - best_cpu=SRTF, best_mem=OPTIMAL, best_disk=SSTF

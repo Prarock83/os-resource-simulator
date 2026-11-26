@@ -1,0 +1,129 @@
+{
+  "cpu": {
+    "comparison": [
+      {
+        "algorithm": "FCFS",
+        "avg_waiting_time": 5.8,
+        "avg_turnaround_time": 9.6,
+        "avg_response_time": 5.8,
+        "cpu_utilization_pct": 100.0,
+        "throughput": 0.2632,
+        "total_time": 19,
+        "context_switches": 4
+      },
+      {
+        "algorithm": "SJF",
+        "avg_waiting_time": 4.8,
+        "avg_turnaround_time": 8.6,
+        "avg_response_time": 4.8,
+        "cpu_utilization_pct": 100.0,
+        "throughput": 0.2632,
+        "total_time": 19,
+        "context_switches": 4
+      },
+      {
+        "algorithm": "SRTF",
+        "avg_waiting_time": 3.8,
+        "avg_turnaround_time": 7.6,
+        "avg_response_time": 1.2,
+        "cpu_utilization_pct": 100.0,
+        "throughput": 0.2632,
+        "total_time": 19,
+        "context_switches": 6
+      },
+      {
+        "algorithm": "PRIORITY",
+        "avg_waiting_time": 6.4,
+        "avg_turnaround_time": 10.2,
+        "avg_response_time": 6.4,
+        "cpu_utilization_pct": 100.0,
+        "throughput": 0.2632,
+        "total_time": 19,
+        "context_switches": 4
+      },
+      {
+        "algorithm": "RR",
+        "avg_waiting_time": 8.8,
+        "avg_turnaround_time": 12.6,
+        "avg_response_time": 3.6,
+        "cpu_utilization_pct": 100.0,
+        "throughput": 0.2632,
+        "total_time": 19,
+        "context_switches": 8
+      }
+    ],
+    "best_waiting_algorithm": "SRTF",
+    "best_turnaround_algorithm": "SRTF"
+  },
+  "memory": {
+    "comparison": [
+      {
+        "algorithm": "FIFO",
+        "page_faults": 15,
+        "page_hits": 5,
+        "fault_rate_pct": 75.0,
+        "hit_ratio_pct": 25.0
+      },
+      {
+        "algorithm": "LRU",
+        "page_faults": 12,
+        "page_hits": 8,
+        "fault_rate_pct": 60.0,
+        "hit_ratio_pct": 40.0
+      },
+      {
+        "algorithm": "OPTIMAL",
+        "page_faults": 9,
+        "page_hits": 11,
+        "fault_rate_pct": 45.0,
+        "hit_ratio_pct": 55.0
+      }
+    ],
+    "best_algorithm": "OPTIMAL"
+  },
+  "deadlock": {
+    "is_safe": true,
+    "safe_sequence": [
+      "P1",
+      "P3",
+      "P4",
+      "P0",
+      "P2"
+    ],
+    "available": [
+      3,
+      3,
+      2
+    ]
+  },
+  "disk": {
+    "comparison": [
+      {
+        "algorithm": "FCFS",
+        "total_head_movement": 640,
+        "avg_seek_distance": 80.0
+      },
+      {
+        "algorithm": "SSTF",
+        "total_head_movement": 236,
+        "avg_seek_distance": 29.5
+      },
+      {
+        "algorithm": "SCAN",
+        "total_head_movement": 331,
+        "avg_seek_distance": 41.38
+      },
+      {
+        "algorithm": "C-SCAN",
+        "total_head_movement": 382,
+        "avg_seek_distance": 47.75
+      },
+      {
+        "algorithm": "LOOK",
+        "total_head_movement": 299,
+        "avg_seek_distance": 37.38
+      }
+    ],
+    "best_algorithm": "SSTF"
+  }
+}

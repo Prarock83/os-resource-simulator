@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSResourceSim — OS Resource-Management Simulator</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">OS</div>
+        <div>
+          <div class="brand-title">OSResourceSim</div>
+          <div class="brand-sub">Python + Bash Kernel Lab</div>
+        </div>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <button class="nav-item active" data-tab="overview">Overview &amp; Telemetry</button>
+        <button class="nav-item" data-tab="cpu">CPU Scheduling</button>
+        <button class="nav-item" data-tab="memory">Memory Management</button>
+        <button class="nav-item" data-tab="deadlock">Deadlock (Banker's)</button>
+        <button class="nav-item" data-tab="disk">Disk Scheduling</button>
+        <button class="nav-item" data-tab="logs">Activity Logs</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="btn-run-benchmarks" class="btn btn-primary full-width">Run Bash Benchmarks</button>
+        <div id="server-status" class="status-pill">API Connected</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Overview &amp; Host OS Telemetry</h1>
+          <p id="page-subtitle" class="muted">Real-time Bash telemetry and cross-module resource-management analytics</p>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-load-defaults" class="btn btn-secondary">Reset Sample Data</button>
+        </div>
+      </header>
+
+      <div id="error-banner" class="alert alert-error hidden"></div>
+      <div id="info-banner" class="alert alert-info hidden"></div>
+
+      <!-- TAB 1: OVERVIEW -->
+      <section id="tab-overview" class="tab-panel active">
+        <div class="card">
+          <div class="card-header">
+            <h2>Live Host OS Telemetry (via <code>scripts/sys_telemetry.sh</code>)</h2>
+            <button id="btn-refresh-telemetry" class="btn btn-secondary btn-sm">Refresh</button>
+          </div>
+          <div class="kpi-grid" id="telemetry-grid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Cross-Algorithm Benchmark Summary</h2>
+            <button id="btn-run-full-analysis" class="btn btn-primary btn-sm">Run Full Comparison</button>
+          </div>
+          <div id="overview-analysis" class="overview-grid">
+            <p class="muted">Click "Run Full Comparison" to evaluate all algorithms on the common sample datasets and export CSV/PNG traces.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: CPU SCHEDULING -->
+      <section id="tab-cpu" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>Process Queue Input</h2>
+              <button id="btn-add-proc" class="btn btn-secondary btn-sm">+ Add Process</button>
+            </div>
+            <div class="table-wrap">
+              <table id="cpu-input-table">
+                <thead>
+                  <tr><th>PID</th><th>Arrival</th><th>Burst</th><th>Priority</th><th></th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <div class="controls-row">
+              <label>Algorithm
+                <select id="cpu-algo">
+                  <option value="FCFS">FCFS</option>
+                  <option value="SJF">SJF (Non-Preemptive)</option>
+                  <option value="SRTF">SRTF (Preemptive)</option>
+                  <option value="PRIORITY">Priority</option>
+                  <option value="RR" selected>Round Robin</option>
+                </select>
+              </label>
+              <label>Quantum (RR)
+                <input id="cpu-quantum" type="number" min="1" value="3" />
+              </label>
+              <button id="btn-run-cpu" class="btn btn-primary">Simulate</button>
+              <button id="btn-compare-cpu" class="btn btn-secondary">Compare All</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><h2>Performance Metrics</h2></div>
+            <div id="cpu-kpis" class="kpi-grid"></div>
+            <div class="card-subheader">Gantt Chart Timeline</div>
+            <div id="cpu-gantt" class="viz-box"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><h2>Process Execution Table &amp; Algorithm Comparison</h2></div>
+          <div class="grid-2">
+            <div class="table-wrap" id="cpu-results-table"></div>
+            <div id="cpu-compare-chart" class="viz-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: MEMORY MANAGEMENT -->
+      <section id="tab-memory" class="tab-panel">
+        <div class="card">
+          <div class="card-header"><h2>Page Replacement Simulator</h2></div>
+          <div class="controls-row">
+            <label class="grow">Page Reference String (comma-separated)
+              <input id="mem-pages" type="text" value="7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1" />
+            </label>
+            <label>Frames
+              <input id="mem-frames" type="number" min="1" max="64" value="3" />
+            </label>
+            <label>Algorithm
+              <select id="mem-algo">
+                <option value="FIFO">FIFO</option>
+                <option value="LRU" selected>LRU</option>
+                <option value="OPTIMAL">Optimal</option>
+              </select>
+            </label>
+            <button id="btn-run-mem" class="btn btn-primary">Simulate</button>
+            <button id="btn-compare-mem" class="btn btn-secondary">Compare All</button>
+          </div>
+          <div id="mem-kpis" class="kpi-grid"></div>
+          <div class="grid-2">
+            <div class="table-wrap" id="mem-steps-table"></div>
+            <div id="mem-compare-chart" class="viz-box"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header"><h2>Contiguous Partition Allocation (First / Best / Worst Fit)</h2></div>
+          <div class="controls-row">
+            <label class="grow">Memory Blocks (KB, comma-separated)
+              <input id="part-blocks" type="text" value="100, 500, 200, 300, 600" />
+            </label>
+            <label class="grow">Process Sizes (KB, comma-separated)
+              <input id="part-procs" type="text" value="212, 417, 112, 426" />
+            </label>
+            <label>Strategy
+              <select id="part-strategy">
+                <option value="FIRST_FIT">First-Fit</option>
+                <option value="BEST_FIT">Best-Fit</option>
+                <option value="WORST_FIT">Worst-Fit</option>
+              </select>
+            </label>
+            <button id="btn-run-part" class="btn btn-primary">Allocate</button>
+          </div>
+          <div id="part-results" class="table-wrap"></div>
+        </div>
+      </section>
+
+      <!-- TAB 4: DEADLOCK -->
+      <section id="tab-deadlock" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header"><h2>Banker's Algorithm Configuration</h2></div>
+            <label>Available Resources Vector (JSON array, e.g. <code>[3, 3, 2]</code>)
+              <input id="banker-avail" type="text" value="[3, 3, 2]" />
+            </label>
+            <label>Allocation Matrix (JSON 2D array)
+              <textarea id="banker-alloc" rows="5">[[0,1,0],[2,0,0],[3,0,2],[2,1,1],[0,0,2]]</textarea>
+            </label>
+            <label>Max Matrix (JSON 2D array)
+              <textarea id="banker-max" rows="5">[[7,5,3],[3,2,2],[9,0,2],[2,2,2],[4,3,3]]</textarea>
+            </label>
+            <div class="controls-row">
+              <label>Optional Request PID (0-based)
+                <input id="banker-req-pid" type="number" min="0" placeholder="e.g. 1" />
+              </label>
+              <label class="grow">Request Vector (JSON array)
+                <input id="banker-req-vec" type="text" placeholder="e.g. [1, 0, 2]" />
+              </label>
+              <button id="btn-run-banker" class="btn btn-primary">Check Safety</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><h2>Safety State &amp; Execution Trace</h2></div>
+            <div id="banker-status"></div>
+            <div class="card-subheader">Computed Need Matrix (Max - Allocation)</div>
+            <div id="banker-need" class="table-wrap"></div>
+            <div class="card-subheader">Safety Sequence Trace</div>
+            <div id="banker-trace" class="table-wrap"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: DISK SCHEDULING -->
+      <section id="tab-disk" class="tab-panel">
+        <div class="card">
+          <div class="card-header"><h2>Disk Arm Scheduling Simulator</h2></div>
+          <div class="controls-row">
+            <label class="grow">Cylinder Requests (comma-separated)
+              <input id="disk-reqs" type="text" value="98, 183, 37, 122, 14, 124, 65, 67" />
+            </label>
+            <label>Initial Head
+              <input id="disk-head" type="number" min="0" value="53" />
+            </label>
+            <label>Disk Size
+              <input id="disk-size" type="number" min="2" value="200" />
+            </label>
+            <label>Direction
+              <select id="disk-dir">
+                <option value="up" selected>Up (Towards Max)</option>
+                <option value="down">Down (Towards 0)</option>
+              </select>
+            </label>
+            <label>Algorithm
+              <select id="disk-algo">
+                <option value="FCFS">FCFS</option>
+                <option value="SSTF">SSTF</option>
+                <option value="SCAN" selected>SCAN</option>
+                <option value="C-SCAN">C-SCAN</option>
+                <option value="LOOK">LOOK</option>
+              </select>
+            </label>
+            <button id="btn-run-disk" class="btn btn-primary">Simulate</button>
+            <button id="btn-compare-disk" class="btn btn-secondary">Compare All</button>
+          </div>
+          <div id="disk-kpis" class="kpi-grid"></div>
+          <div class="grid-2">
+            <div id="disk-path-viz" class="viz-box"></div>
+            <div id="disk-compare-chart" class="viz-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 6: LOGS -->
+      <section id="tab-logs" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h2>Centralized Activity &amp; Validation Log</h2>
+            <div>
+              <button id="btn-refresh-logs" class="btn btn-secondary btn-sm">Refresh</button>
+              <button id="btn-clear-logs" class="btn btn-secondary btn-sm">Clear</button>
+            </div>
+          </div>
+          <div id="logs-table" class="table-wrap"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
